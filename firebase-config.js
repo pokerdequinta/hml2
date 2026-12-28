@@ -5,7 +5,7 @@
    ============================================================ */
 
 window.PQ_FIREBASE = {
-  enabled: true,
+  enabled: false,
 
   /* Configuração web pública do projeto Firebase. */
   config: {

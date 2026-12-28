@@ -4,7 +4,7 @@
    fallback offline e fontes com stale-while-revalidate.
    ============================================================ */
 
-const VERSION = "pq-2027-v2.1.2";
+const VERSION = "pq-2027-v3.0.0";
 const STATIC_CACHE = `${VERSION}-static`;
 const FONT_CACHE = `${VERSION}-fonts`;
 const APP_ROOT = new URL("./", self.location.href).pathname;
@@ -16,11 +16,15 @@ const APP_SHELL = [
   "./offline.html",
   "./manifest.webmanifest",
   "./css/styles.css",
+  "./css/pdq-2027-overrides.css",
+  "./content/regulamento.html",
   "./js/data.js",
   "./js/textos.js",
   "./js/firebase-config.js",
   "./js/firebase-data.js",
   "./js/app.js",
+  "./js/pdq-2027-pages.js",
+  "./inner-data.js",
   "./logo%20pdq.png",
   "./assets/icons/favicon-32.png",
   "./assets/icons/icon-192.png",
@@ -28,7 +32,6 @@ const APP_SHELL = [
   "./assets/icons/maskable-512.png",
   "./assets/icons/apple-touch-icon.png",
   "./assets/poker-de-quinta-2027.ics",
-  "./assets/regulamento-poker-de-quinta-2027.pdf",
 ];
 
 const FONT_HOSTS = ["fonts.googleapis.com", "fonts.gstatic.com"];
